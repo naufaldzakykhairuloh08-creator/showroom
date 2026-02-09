@@ -1,0 +1,125 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-showroom {
+  display: flex;
+  align-items: left; 
+  gap: 15px;           
+}
+
+.logo {
+  width: 60px;   
+  height: auto;
+}
+
+.judul-showroom {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0; 
+}
+
+
+/* beranda */
+.bg-blur {
+  position: relative;
+  overflow: hidden;
+  color: #fff; 
+}
+
+.bg-blur::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image: url("background.jpeg"); /* ganti sesuai gambar kamu */
+  background-size: cover;
+  background-position: center;
+
+  filter: blur(1px);
+  transform: scale(1.1);
+  z-index: 1;
+}
+
+
+.bg-blur .container {
+  position: relative;
+  z-index: 2;
+
+  background: rgba(0, 0, 0, 0.5); 
+  padding: 30px;
+  border-radius: 10px;
+}
+
+
+/* Section */
+.section {
+  padding: 60px 0;
+}
+
+/* Card */
+.service-card {
+  transition: 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobil */
+.car-img {
+  width: 400px;
+  border-radius: 10px;
+  border: 3px solid #333;
+}
+
+/* Form */
+.form-box {
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  background: #212529;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 50px;
+}
+
+.btn-wa {
+  background: #25d366;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.btn-ig {
+  background: #e1306c;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.wrapper {
+  position: relative;
+  width: 800px;
+  height: 200px;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 5);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 30px rgba(, 0, 0, 0 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

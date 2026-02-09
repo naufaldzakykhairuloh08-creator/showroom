@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>TKJ 1 Showroom</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="rapa.css" />
+  </head>
+
+  <body>
+    <!-- ===== LOGO ===== -->
+    <nav class="navbar bg-light">
+      <div class="container justify-content-center text-center">
+        <img src="logo.jpeg" alt="Logo" class="logo" />
+        <h1 class="judul-showroom">TKJ 1 SHOWROOM</h1>
+      </div>
+    </nav>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Menu</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#promo">Promo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+
+            <!-- Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="showroomDropdown" role="button" data-bs-toggle="dropdown"> Showroom Mobil </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" onclick="showCar('avanza')">Toyota Avanza</a></li>
+                <li><a class="dropdown-item" onclick="showCar('civic')">Honda Civic</a></li>
+                <li><a class="dropdown-item" onclick="showCar('fortuner')">Toyota Fortuner</a></li>
+                <li><a class="dropdown-item" onclick="showCar('pajero')">Pajero Sport</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== SHOWROOM IMAGE ===== -->
+    <div id="carImage" class="container text-center my-4"></div>
+
+    <!-- ===== BERANDA ===== -->
+    <section id="beranda" class="section">
+  <div class="container">
+    <section id="beranda" class="section bg-blur">
+  <div class="container">
+    <h2>Showroom Mobil TKJ 1</h2>
+
+    <p>
+      TKJ 1 Showroom merupakan sebuah pusat penjualan dan layanan otomotif yang hadir untuk memberikan solusi terbaik 
+      bagi masyarakat dalam memenuhi kebutuhan kendaraan bermotor, khususnya mobil. Kami berkomitmen untuk menghadirkan 
+      pengalaman membeli mobil yang aman, nyaman, dan terpercaya dengan mengutamakan kualitas produk serta kepuasan pelanggan.
+      Sejak awal berdiri, TKJ 1 Showroom terus berkembang dan berinovasi mengikuti kemajuan dunia otomotif yang semakin pesat.
+    </p>
+
+    <p>
+      Di TKJ 1 Showroom, pelanggan dapat menemukan berbagai pilihan mobil dari merek-merek ternama, mulai dari mobil keluarga 
+      yang nyaman dan irit bahan bakar, mobil SUV yang tangguh untuk berbagai medan, hingga mobil dengan desain modern dan 
+      performa tinggi. Setiap unit mobil yang kami tawarkan telah melalui proses pemeriksaan dan seleksi yang ketat, sehingga 
+      kualitas, keamanan, dan kelayakan kendaraan selalu terjamin.
+    </p>
+
+    <p>
+      Tidak hanya berfokus pada penjualan mobil, TKJ 1 Showroom juga menyediakan berbagai layanan pendukung seperti servis dan 
+      perawatan berkala yang ditangani oleh mekanik profesional dan berpengalaman. Kami menggunakan peralatan modern serta 
+      suku cadang asli untuk memastikan performa kendaraan tetap optimal dan aman digunakan dalam jangka panjang. 
+      Selain itu, pelanggan juga dapat berkonsultasi langsung mengenai perawatan kendaraan yang sesuai dengan kebutuhan masing-masing.
+    </p>
+
+    <p>
+      Kami memahami bahwa membeli mobil merupakan keputusan penting yang membutuhkan pertimbangan matang. Oleh karena itu, 
+      TKJ 1 Showroom menyediakan layanan konsultasi pembiayaan dengan berbagai pilihan kredit dan cicilan yang fleksibel. 
+      Dengan dukungan lembaga pembiayaan terpercaya, kami siap membantu pelanggan mendapatkan solusi pembayaran yang sesuai 
+      dengan kemampuan dan kebutuhan finansial mereka.
+    </p>
+
+    <p>
+      Berlokasi strategis di Jl. Raya Tambun Selatan, Bekasi, TKJ 1 Showroom mudah dijangkau dari berbagai wilayah sekitarnya. 
+      Kami menyediakan fasilitas showroom yang nyaman, ruang tunggu ber-AC, area konsultasi yang ramah, serta kesempatan 
+      untuk melakukan test drive agar pelanggan dapat merasakan langsung kenyamanan dan performa mobil pilihan mereka 
+      sebelum melakukan pembelian.
+    </p>
+
+    <p>
+      Sebagai bentuk komitmen terhadap kepuasan pelanggan, TKJ 1 Showroom juga rutin menghadirkan berbagai promo menarik, 
+      seperti potongan harga, bonus aksesoris, serta paket servis gratis. Kami percaya bahwa kepuasan pelanggan adalah 
+      kunci utama keberhasilan, sehingga kami selalu berusaha memberikan pelayanan terbaik dan membangun hubungan jangka panjang 
+      dengan setiap pelanggan.
+    </p>
+
+    <p>
+      Dengan tim yang profesional, pelayanan yang ramah, serta produk dan layanan berkualitas, TKJ 1 Showroom siap menjadi 
+      mitra terpercaya Anda dalam menemukan mobil impian. Kami mengundang Anda untuk mengunjungi showroom kami dan merasakan 
+      sendiri pengalaman layanan otomotif yang berbeda, nyaman, dan berkelas bersama TKJ 1 Showroom.
+    </p>
+  </div>
+</section>
+
+
+    <!-- ===== LAYANAN ===== -->
+
+    <section id="layanan" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4">Layanan Showroom Mobil</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Penjualan Mobil Baru</h5>
+                <p class="card-text">Berbagai pilihan mobil terbaru dari merek ternama dengan teknologi mutakhir dan desain modern.</p>
+                <img src="https://plus.unsplash.com/premium_photo-1661277710424-93c4642eb716?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8" alt="logo" width="100">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Servis & Perawatan</h5>
+                <p class="card-text">Tim mekanik berpengalaman siap menjaga mobil Anda tetap dalam kondisi prima dengan servis berkala.</p>
+                <img src="https://astraotoshop.com/asset/article-aop/service-berkala-mobil%20(1)_20240624.webp" alt="logo" width="100">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Suku Cadang Asli</h5>
+                <p class="card-text">Kami menyediakan spare part resmi agar performa mobil tetap optimal dan aman digunakan.</p>
+                <img src="https://assets.promediateknologi.id/crop/0x0:0x0/0x0/webp/photo/riaupos/3638-8a43ecb5-1986-4210-8c1d-2f2742291a96.jpeg" alt="logo" width="100">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Konsultasi Pembiayaan</h5>
+                <p class="card-text">Opsi kredit dan cicilan fleksibel dengan dukungan lembaga pembiayaan terpercaya.</p>
+                <img src="https://www.mesinpaving.co.id/public/uploads/about-us/hero/1658457363.jpeg" alt="logo" width="100">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Test Drive</h5>
+                <p class="card-text">Rasakan langsung kenyamanan dan performa mobil pilihan Anda sebelum membeli.</p>
+                <img src="https://www.gardaoto.com/wp-content/uploads/2022/07/Tips-Aman-Saat-Test-Drive-Mobil-di-Pameran-Otomotif.jpg" alt="logo" width="100">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROMO ===== -->
+   <section id="promo" class="section text-center">
+  <div class="container">
+    <h2>Promo Spesial Bulan Ini</h2>
+
+    <p class="lead">
+      Jangan lewatkan kesempatan emas di TKJ 1 Showroom! 
+      Khusus bulan ini, kami menghadirkan berbagai penawaran spesial 
+      yang dirancang untuk membantu Anda mendapatkan mobil impian 
+      dengan harga terbaik dan keuntungan maksimal.
+    </p>
+
+    <p>
+      Nikmati <strong>diskon hingga jutaan rupiah</strong> untuk pembelian mobil tertentu, 
+      serta <strong>bonus aksesoris eksklusif</strong> seperti karpet premium, kaca film, 
+      dan cover mobil gratis. Tidak hanya itu, setiap pembelian mobil juga berkesempatan 
+      mendapatkan <strong>gratis servis berkala</strong> selama periode tertentu, sehingga 
+      Anda tidak perlu khawatir mengenai perawatan kendaraan di awal pemakaian.
+    </p>
+
+    <p>
+      Bagi Anda yang memilih metode kredit, TKJ 1 Showroom menawarkan 
+      <strong>uang muka ringan</strong>, <strong>bunga rendah</strong>, serta 
+      <strong>cicilan fleksibel</strong> yang dapat disesuaikan dengan kemampuan Anda. 
+      Proses pengajuan kredit cepat dan mudah dengan dukungan lembaga pembiayaan terpercaya, 
+      sehingga Anda bisa membawa pulang mobil idaman tanpa ribet.
+    </p>
+
+    <p>
+      Selain itu, kami juga memberikan <strong>promo tukar tambah</strong> dengan harga 
+      penawaran terbaik untuk kendaraan lama Anda. Tim kami akan melakukan pengecekan 
+      secara transparan dan profesional agar Anda mendapatkan nilai jual yang maksimal.
+    </p>
+
+    <p>
+      Promo ini berlaku dalam waktu terbatas dan jumlah unit terbatas. 
+      Segera kunjungi TKJ 1 Showroom atau hubungi tim marketing kami 
+      untuk mendapatkan informasi lengkap dan penawaran terbaik sebelum promo berakhir.
+    </p>
+
+    <a href="https://wa.me/6289637761693" class="btn btn-primary btn-lg mt-3">
+      Hubungi Kami Sekarang
+    </a>
+  </div>
+</section>
+
+
+    <!-- ===== ABOUT ===== -->
+      <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4"><strong>TENTANG KAMI</strong></h2>
+     
+
+    <div class="row mb-4">
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="rapa.jpeg" alt="logo" width="76">
+        <h5 class="card-title">Rafa Alviano Septian</h5>
+        <p class="card-text">Ceo of Showroom</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://www.ui.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Indonesia</a>
+          <a href="https://ugm.ac.id/id/" target="_blank" class="btn btn-outline-success btn-sm">Universitas Gadjah Mada</a>
+          <a href="https://www.ox.ac.uk/" target="_blank" class="btn btn-outline-warning btn-sm">Oxford University</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Testimoni Rafa -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Detailing mobil saya sangat rapi dan bersih, hasilnya memuaskan sekali."</p>
+          <footer class="blockquote-footer">Andi, Jakarta</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4">
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="erlangga.jpeg" alt="logo" width="76">
+        <h5 class="card-title">Erlangga Satya</h5>
+        <p class="card-text">Posisi Terkait di Dealer</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://unsri.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Sriwijaya</a>
+          <a href="https://unej.ac.id/" target="_blank" class="btn btn-outline-success btn-sm">Universitas Jember</a>
+          <a href="https://www.unila.ac.id/" target="_blank" class="btn btn-outline-warning btn-sm">Universitas Lampung</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Testimoni Erlangga -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Dealer ini sangat transparan dan membantu saya menemukan mobil sesuai kebutuhan."</p>
+          <footer class="blockquote-footer">Sinta, Bandung</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4">
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="fahri.jpeg" alt="logo" width="76">
+        <h5 class="card-title">Muhammad Fahri</h5>
+        <p class="card-text">Administrasi & Operasional</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://uny.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Negeri Yogyakarta</a>
+          <a href="https://unand.ac.id/" target="_blank" class="btn btn-outline-success btn-sm">Universitas Andalas</a>
+          <a href="https://unmul.ac.id/" target="_blank" class="btn btn-outline-warning btn-sm">Universitas Mulawarman</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Testimoni Fahri -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Administrasi showroom sangat cepat dan proses operasionalnya efisien."</p>
+          <footer class="blockquote-footer">Rudi, Surabaya</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4">
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="panja.jpeg" alt="logo" width="76">
+        <h5 class="card-title">Ravanza</h5>
+        <p class="card-text">Penjualan & Layanan</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://ub.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Brawijaya</a>
+          <a href="https://unhas.ac.id/" target="_blank" class="btn btn-outline-success btn-sm">Universitas Hasanuddin</a>
+          <a href="https://uns.ac.id/" target="_blank" class="btn btn-outline-warning btn-sm">Universitas Sebelas Maret</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Testimoni Ravanza -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Tim penjualan sangat ramah dan layanan purna jualnya luar biasa."</p>
+          <footer class="blockquote-footer">Dewi, Yogyakarta</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4">
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="nopal.jpeg" alt="logo" width="100" height="76">
+        <h5 class="card-title">Noufal Akbar SY</h5>
+        <p class="card-text">Manajemen</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://www.undip.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Diponegoro</a>
+          <a href="https://www.unair.ac.id/" target="_blank" class="btn btn-outline-success btn-sm">Universitas Airlangga</a>
+          <a href="https://www.unpad.ac.id/" target="_blank" class="btn btn-outline-warning btn-sm">Universitas Padjadjaran</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Testimoni Noufal -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Manajemen showroom sangat profesional, membuat proses pembelian mobil jadi mudah."</p>
+          <footer class="blockquote-footer">Bima, Semarang</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mb-4">
+  <!-- Card Valentino Jiraiya -->
+  <div class="col-md-4 mb-3">
+    <div class="card">
+      <div class="card-body text-center">
+        <img src="jiraya.jpeg" alt="logo" width="100" height="76">
+        <h5 class="card-title">Valentino Jiraiya</h5>
+        <p class="card-text">Area Bengkel dan Servis</p>
+        <p class="fw-bold">Lulusan Universitas:</p>
+        <div class="d-grid gap-2">
+          <a href="https://www.ui.ac.id/" target="_blank" class="btn btn-outline-primary btn-sm">Universitas Indonesia</a>
+          <a href="https://www.itb.ac.id/" target="_blank" class="btn btn-outline-success btn-sm">Institut Teknologi Bandung</a>
+          <a href="https://www.ugm.ac.id/" target="_blank" class="btn btn-outline-warning btn-sm">Universitas Gadjah Mada</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimoni Valentino Jiraiya -->
+  <div class="col-md-8">
+    <div class="card shadow">
+      <div class="card-body">
+        <h6 class="text-primary">Testimoni Terbaik</h6>
+        <blockquote class="blockquote mb-0">
+          <p>"Bengkel dan servis di showroom ini sangat profesional. Mobil saya ditangani dengan cepat, hasil servis memuaskan, dan teknisi sangat ramah."</p>
+          <footer class="blockquote-footer">Pelanggan: Fajar, Depok</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- ===== FORM ===== -->
+    <div class="container my-5">
+      <form class="form-box">
+        <h4 class="mb-3">Login</h4>
+        <input type="email" class="form-control mb-3" placeholder="Email" />
+        <input type="password" class="form-control mb-3" placeholder="Password" />
+        <button class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <p>© 2026 TKJ 1 Showroom | Bekasi</p>
+      <a href="https://wa.me/6289637761693" class="btn-wa">WhatsApp</a>
+      <a href="https://www.instagram.com/showroom_legacy" class="btn-ig">Instagram</a>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script Mobil -->
+    <script>
+      function showCar(car) {
+        const data = {
+          avanza: ['https://static.wixstatic.com/media/304dbc_e38bc99264104901b33f72b7e02edefa~mv2.png', 'Rp 350.000 / hari'],
+          civic: ['https://imgcdn.oto.com/large/gallery/color/14/1631/honda-civic-hatchback-color-600238.jpg', 'Rp 500.000 / hari'],
+          fortuner: ['https://awsimages.detik.net.id/community/media/visual/2022/03/22/toyota-fortuner.png?w=1200', 'Rp 700.000 / hari'],
+          pajero: ['https://64.media.tumblr.com/5a8a71e378cf7b0fadc50f05d5ceb60d/b2198e56ff413621-12/s1280x1920/c2c12a0741eaf9e954719f27d0902322cac2fd2e.jpg', 'Rp 300.000 / hari'],
+        };
+
+        document.getElementById('carImage').innerHTML = `
+    <img src="${data[car][0]}" class="car-img">
+    <h4 class="mt-3">${data[car][1]}</h4>
+  `;
+      }
+    </script>
+  </body>
+</html>
+
